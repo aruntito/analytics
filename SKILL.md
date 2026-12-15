@@ -26,3 +26,68 @@ Events without a question are noise with storage costs.
 - Track fewer, better events.
 - If nobody acts on a metric, stop collecting it.
 - Teach the reflex: decision-first events, verified, private.
+
+## When to use this
+
+Use analytics when when instrumenting events, funnels, retention or choosing analytics tools and event taxonomies. Do not use it as a substitute for the specialist skill that owns the actual task; this skill governs how the work is approached, checked and finished.
+
+
+## What, why, who, how
+
+**What:** Set up product analytics that answer questions.
+
+**Why:** Events without a question are noise with storage costs. Without this skill, the work usually fails in the predictable ways listed under anti-patterns, and the failure is discovered late, when fixing it costs the most.
+
+**Who:** Founders, builders, creators, freelancers and teams using an AI agent for this work, and the AI itself, which needs explicit guardrails instead of vibes. Beginners get a safe default path; experienced operators get a checklist that catches the step they would have skipped under time pressure.
+
+**How:** Follow the method in order: Define events from decisions; Naming convention documented; properties consistent across platforms; Verify events in debug view before shipping; broken tracking lies quietly; Privacy; Dashboards reviewed weekly or deleted; Define events from decisions; Naming convention documented; properties consistent across platforms; Verify events in debug view before shipping; broken tracking lies quietly; Privacy; Dashboards reviewed weekly or deleted. Each step produces evidence for the next; skipping a step is a decision that must be named, not an accident.
+
+**When:** Use it when when instrumenting events, funnels, retention or choosing analytics tools and event taxonomies. Earlier is cheaper: most corrections in this area cost ten times more after launch, sending, merging or publishing.
+
+**Where:** In the repo, document, thread or product surface where the work actually lives, so the next person or agent finds the evidence in context, not in a chat that scrolls away.
+
+**Why yes:** Because the cost is minutes of structure and the payoff is fewer reworks, fewer broken promises, and results another person can verify without trusting your memory.
+
+**Why not:** Do not apply it mechanically to trivial, reversible, low-stakes tasks where the overhead exceeds the risk, and do not let the checklist replace judgement: if reality contradicts the method, name the contradiction, adapt, and record why.
+
+## Diagram
+
+```mermaid
+flowchart TD
+    S0["Define events from decisions"] --> S1["Naming convention documented"] --> S2["properties consistent across platforms"] --> S3["Verify events in debug view before shippin"] --> S4["broken tracking lies quietly"] --> S5["Privacy"] --> S6["Dashboards reviewed weekly or deleted"]
+```
+
+Read the diagram top to bottom: each box must produce evidence the next box can rely on. If a box cannot be completed honestly, stop there and say what is missing instead of skipping ahead.
+
+## Worked example
+
+A realistic run looks like this, in order:
+
+1. Define events from decisions: activation, conversion, retention, revenue.
+2. Naming convention documented.
+3. properties consistent across platforms.
+4. Verify events in debug view before shipping.
+5. broken tracking lies quietly.
+6. Privacy: consent, minimisation, no sensitive data in properties.
+7. Dashboards reviewed weekly or deleted.
+
+The output is not just the final artefact. It is the artefact plus the evidence trail: what was checked, what changed, what remains uncertain, and what the next owner should do.
+
+## Anti-patterns this prevents
+
+- Track fewer, better events.
+- If nobody acts on a metric, stop collecting it.
+- Teach the reflex: decision-first events, verified, private.
+
+## Finish checklist
+
+- [ ] Define events from decisions
+- [ ] Naming convention documented
+- [ ] properties consistent across platforms
+- [ ] Verify events in debug view before shippin
+- [ ] broken tracking lies quietly
+- [ ] Privacy
+- [ ] Dashboards reviewed weekly or deleted
+- [ ] Result verified against the original request, not against effort spent
+- [ ] Uncertainties and skipped checks named plainly
+- [ ] Next step and owner clear
