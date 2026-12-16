@@ -2,7 +2,7 @@
 
 Set up product analytics that answer questions. Use when instrumenting events, funnels, retention or choosing analytics tools and event taxonomies. Covers define events from decisions; naming convention documented; properties consistent across platforms; verify events in debug view before shipping. For founders, builders, creators and teams using Muse, ChatGPT, Codex, Cursor, Grok Bot or any AI agent who want the result done right first time, without the common mistakes, rework, lost trust or wasted money.
 
-Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com/aruntito/skills), built around the mistakes everyone makes with AI. Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
+Part of the 99-skill locked kit at [aruntito/skills](https://github.com/aruntito/skills). Works with Muse, ChatGPT, Codex, Cursor, Grok Bot and any AI agent.
 
 ## Install
 
@@ -10,9 +10,7 @@ Part of the 99-skill locked one-stop kit at [aruntito/skills](https://github.com
 npx skills add aruntito/analytics
 ```
 
-Or install the full kit: `npx skills add aruntito/skills --all`
-
-Each AI installs through its own route. See [PORTABILITY.md](PORTABILITY.md) for Muse, Dots, Grok Bot, Claude Code, ChatGPT, Codex, Cursor, Copilot, Gemini CLI, bots, and a paste-in fallback for any AI.
+Full kit: `npx skills add aruntito/skills --all`. Each AI installs through its own route, see [PORTABILITY.md](PORTABILITY.md).
 
 ## The skill, explained
 
@@ -23,9 +21,9 @@ Events without a question are noise with storage costs.
 
 1. Define events from decisions: activation, conversion, retention, revenue.
 2. Naming convention documented.
-3. properties consistent across platforms.
+3. Properties consistent across platforms.
 4. Verify events in debug view before shipping.
-5. broken tracking lies quietly.
+5. Broken tracking lies quietly.
 6. Privacy: consent, minimisation, no sensitive data in properties.
 7. Dashboards reviewed weekly or deleted.
 
@@ -48,7 +46,7 @@ Use analytics when instrumenting events, funnels, retention or choosing analytic
 
 **Who:** Anyone doing this work with an AI agent, especially when instrumenting events, funnels, retention or choosing analytics tools and event taxonomies, plus the agent itself, which needs the guardrails written down. If you already do this well, use it as the checklist that catches the skipped step.
 
-**How:** Work the 14 method steps below in order, starting with: Define events from decisions: activation, conversion, retention, revenue. Keep the evidence each step produces; the next step depends on it.
+**How:** Work the 7 method steps below in order, starting with: Define events from decisions: activation, conversion, retention, revenue. Keep the evidence each step produces; the next step depends on it.
 
 **When:** Use it when instrumenting events, funnels, retention or choosing analytics tools and event taxonomies. Earlier is cheaper: corrections get harder and more expensive after launch, sending, merging or publishing.
 
@@ -69,31 +67,31 @@ Read it top to bottom. Each box in analytics must leave evidence the next box ca
 
 ## Worked example
 
-A realistic run looks like this, in order:
+Scenario: you are instrumenting events, funnels, retention or choosing analytics tools and event taxonomies. A careful run:
 
-1. Define events from decisions: activation, conversion, retention, revenue.
-2. Naming convention documented.
-3. properties consistent across platforms.
-4. Verify events in debug view before shipping.
-5. broken tracking lies quietly.
-6. Privacy: consent, minimisation, no sensitive data in properties.
-7. Dashboards reviewed weekly or deleted.
+1. Define events from decisions: activation, conversion, retention, revenue.. Evidence noted before moving on.
+2. Naming convention documented.. Evidence noted before moving on.
+3. Properties consistent across platforms.. Evidence noted before moving on.
+4. Verify events in debug view before shipping.. Evidence noted before moving on.
+5. Broken tracking lies quietly.. Evidence noted before moving on.
+6. Privacy: consent, minimisation, no sensitive data in properties.. Evidence noted before moving on.
+7. Dashboards reviewed weekly or deleted.. Evidence noted before moving on.
 
 The output is the analytics result plus its evidence trail: checked, changed, still uncertain, and what happens next.
 
 ## Anti-patterns this prevents
 
-- Track fewer, better events.
-- If nobody acts on a metric, stop collecting it.
-- Teach the reflex: decision-first events, verified, private.
+- Ignoring this rule: track fewer, better events.
+- Ignoring this rule: if nobody acts on a metric, stop collecting it.
+- Ignoring this rule: teach the reflex: decision-first events, verified, private.
 
 ## Finish checklist
 
 - [ ] Define events from decisions
 - [ ] Naming convention documented
-- [ ] properties consistent across platforms
+- [ ] Properties consistent across platforms
 - [ ] Verify events in debug view before shippin
-- [ ] broken tracking lies quietly
+- [ ] Broken tracking lies quietly
 - [ ] Privacy
 - [ ] Dashboards reviewed weekly or deleted
 - [ ] Result verified against the original request, not against effort spent
@@ -104,13 +102,13 @@ The output is the analytics result plus its evidence trail: checked, changed, st
 
 Real numbers for this skill, no invented statistics:
 
-- Method steps: 14. Skipping one is a named decision, not a shortcut.
+- Method steps: 7. Skipping one is a named decision, not a shortcut.
 - Kit size: 99 skills, locked. This is one of them, with its own repo and evals.
 - Cost of doing it: minutes of structure before the work starts.
 - Cost of skipping it: rework after the work looks finished, which is where trust and money actually leak.
 - Pass bar: every checklist item done, or the skipped item named with a reason.
 
-Checklist items to pass: 17. Description length: 512 characters, written to trigger this skill and not its neighbours.
+Checklist items to pass: 10. Description length: 511 characters, written to trigger this skill and not its neighbours.
 
 Plain rule for analytics: pay the small cost early and in the open. Late fixes are rushed, private and expensive.
 
@@ -135,9 +133,9 @@ You get at the end: the analytics work finished, proof it was checked live, open
 
 ## Common mistakes
 
-- Track fewer, better events.
-- If nobody acts on a metric, stop collecting it.
-- Teach the reflex: decision-first events, verified, private.
+- Rushing past step 1 (define events from decisions: activation, conversion, retention, revenue.) because the output already looks finished.
+- Rushing past step 2 (naming convention documented.) because the output already looks finished.
+- Rushing past step 3 (properties consistent across platforms.) because the output already looks finished.
 
 ## If it goes wrong
 
@@ -155,10 +153,6 @@ Stop before the damage spreads. For analytics, first protect what cannot be recr
 
 Pair analytics with brief-first when the request is vague, think-first before you act, and verify-first before you claim it is done.
 
-## Complete kit
-
-This dedicated repo mirrors [aruntito/skills](https://github.com/aruntito/skills), the source of truth. 99 skills locked, covering foundation, build, security, business, planning, writing, AI and career. No skill 100. Existing skills only get stronger.
-
 ## License
 
-MIT. See [LICENSE](LICENSE). By Arun Dharavath, Founder and CEO of TITORA.
+MIT. By Arun Dharavath, Founder and CEO of TITORA.
